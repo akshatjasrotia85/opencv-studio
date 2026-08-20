@@ -1,0 +1,6 @@
+numpy
+opencv-python-headless
+pandas
+rembg[cpu]
+rembg[gpu]
+streamlit
